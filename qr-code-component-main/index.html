@@ -1,0 +1,79 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    
+    <title>Frontend Mentor | QR code component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      @font-face {
+        font-family: 'Outfit';
+        src: url('qr-code-component-main\font\Outfit-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'Outfit';
+        src: url('qr-code-component-main\font\Outfit-Bold.woff2') format('woff2');
+        font-weight: 700;
+        font-style: normal;
+      }
+      body {
+  min-height: 100vh;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center; /* QUAN TRỌNG */
+
+  background-color: hsl(212, 45%, 89%);
+  font-size: 15px;
+  font-family: 'Outfit', sans-serif;
+  text-align: center;
+}
+
+      section {
+        border-radius: 30px;
+        max-width: 320px ;
+        background-color: hsl(0, 0%, 100%);
+
+      }
+      .attribution {
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .attribution img {
+        border-radius: 10px ;
+        width: 100%;
+        height: auto;
+      
+      }
+      h2 {
+        font-weight: 700;
+        margin-bottom: 2px;
+        
+      }
+      p{
+        font-weight: 400;
+        color: hsl(220, 15%, 55%);
+        
+      }
+    </style>
+  </head>
+  <body>
+
+  <section>
+      <div class="attribution">
+        <img src="images/image-qr-code.png" alt="qr code">
+        <h2>Improve your front-end skills by building projects</h1>
+        <p>scan the Qr code to visit Frontend Mentor and take you coding skills to the next level</p>
+      </div>
+    </section>
+  </body>
+  </html>
